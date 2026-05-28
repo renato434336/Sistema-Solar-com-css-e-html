@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Solar CSS</title>
+
+<link rel="stylesheet" href="./style.css">
+
+<link rel="stylesheet" href="./orbita.css">
+
+<link rel="stylesheet" href="./painel.css">
+
+<link rel="stylesheet" href="./animacao.css">
+
+</head>
+<body>
+
+    <input type="checkbox" id="toggle-orbitas">
+
+<label for="toggle-orbitas" class="botao-orbitas">
+    
+</label>
+
+
+
+    <!-- Planetas -->
+<div class="sistema-solar">
+
+    <div class="sol">
+
+        <div class="sol planeta"></div>
+
+    </div>
+
+    <div id="sol-info" class="painel sol-painel">
+
+
+    <h2>Sol</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>~1.391.400 km</p>
+<br>
+<h3>Distância da Terra</h3>
+<p>~149,6 milhões km</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Superfície: ~5.500 °C</p>
+<p>Núcleo: ~15 milhões °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Hidrogênio (~74%) e hélio (~24%)</p>
+<br>
+<h3>Gravidade</h3>
+<p>274 m/s²</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Vem do latim "Sol", relacionado ao deus romano do Sol.</p>
+
+
+</div>
+
+
+    <div class="orbita mercurio-orbita">
+
+        <div class="mercurio planeta"></div>
+
+
+    </div>
+
+    <div id="mercurio-info" class="painel mercurio-painel">
+
+    <h2>Mercúrio</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>4.879 km</p>
+<br>
+<h3>Distância da Terra</h3>
+<p>~77 milhões km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>88 dias terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: 430 °C</p>
+<p>Mínima: -180 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Quase inexistente; traços de oxigênio, sódio, hidrogênio e hélio.</p>
+<br>
+<h3>Gravidade</h3>
+<p>3,7 m/s²</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Mensageiro dos deuses na mitologia romana.</p>
+</div>
+
+    <div class="orbita venus-orbita">
+
+        <div class="venus planeta"></div>
+
+    </div>
+
+    <div id="venus-info" class="painel venus-painel">
+
+    <h2>Vênus</h2>
+<br>
+<h3>Diâmetro</h3>
+<p>12.104 km</p>
+<br>
+<h3>Distância da Terra</h3>
+<p>~41 milhões km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>225 dias terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: ~475 °C</p>
+<p>Mínima: ~460 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Dióxido de carbono (~96%), nitrogênio e nuvens de ácido sulfúrico.</p>
+<br>
+<h3>Gravidade</h3>
+<p>8,87 m/s²</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Deusa romana do amor e da beleza.</p>
+
+</div>
+
+
+    <div class="orbita terra-orbita">
+
+        <div class="terra-container">
+
+            <div class="terra planeta"></div>
+
+            <div class="lua-orbita">
+
+            
+                    <div class="lua planeta"></div>
+            
+            </div>
+            
+
+
+        </div>
+
+
+    </div>
+
+    <div id="terra-info" class="painel terra-painel">
+
+    <h2>Terra</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>12.742 km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>365 dias</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima registrada: 56,7 °C</p>
+<p>Mínima registrada: -89,2 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Nitrogênio (~78%) e oxigênio (~21%).</p>
+<br>
+<h3>Gravidade</h3>
+<p>9,81 m/s²</p>
+<br>
+<h3>Quantidade de luas</h3>
+<p>1</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Palavra germânica relacionada ao “solo/chão”.</p>
+
+</div>
+
+<div id="lua-info" class="painel lua-painel">
+
+    <h2>Lua</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>3.474 km</p>
+<br>
+<h3>Distância da Terra</h3>
+<p>~384.400 km</p>
+<br>
+<h3>Translação ao redor da Terra</h3>
+<p>27,3 dias terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: 127 °C</p>
+<p>Mínima: -173 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Atmosfera extremamente fina (exosfera), composta por hélio, neônio e argônio.</p>
+<br>
+<h3>Gravidade</h3>
+<p>1,62 m/s²</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Do latim "Luna", nome da deusa romana da Lua.</p>
+
+</div>
+
+
+    <div class="orbita marte-orbita">
+
+        <div class="marte planeta"></div>
+
+    </div>
+
+    <div id="marte-info" class="painel marte-painel">
+
+    <h2>Marte</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>6.779 km</p>
+<br>
+<h3>Distância da Terra</h3>
+<p>~225 milhões km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>687 dias terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: 20 °C</p>
+<p>Mínima: -125 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Dióxido de carbono (~95%), nitrogênio e argônio.</p>
+<br>
+<h3>Gravidade</h3>
+<p>3,71 m/s²</p>
+<br>
+<h3>Quantidade de luas</h3>
+<p>2</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Deus romano da guerra.</p>
+
+</div>
+
+
+    <div class="orbita jupiter-orbita">
+
+        <div class="jupiter planeta"></div>
+
+    </div>
+
+    <div id="jupiter-info" class="painel jupiter-painel">
+
+    <h2>Júpiter</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>139.820 km</p>
+<br>
+<h3>Distância da Terra</h3>
+<p>~628 milhões km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>11,86 anos terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: ~-100 °C</p>
+<p>Mínima: ~-145 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Hidrogênio e hélio.</p>
+<br>
+<h3>Gravidade</h3>
+<p>24,79 m/s²</p>
+<br>
+<h3>Quantidade de luas</h3>
+<p>115 conhecidas</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Rei dos deuses na mitologia romana.</p>
+
+</div>
+
+
+
+    <div class="orbita saturno-orbita">
+
+        <div class="saturno planeta"></div>
+
+    </div>
+
+    <div id="saturno-info" class="painel saturno-painel">
+
+    <h2>Saturno</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>116.460 km</p>
+<br>
+<h3>Distância da Terra</h3>
+<p>~1,2 bilhão km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>29,4 anos terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: ~-130 °C</p>
+<p>Mínima: ~-190 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Hidrogênio e hélio.</p>
+<br>
+<h3>Gravidade</h3>
+<p>10,44 m/s²</p>
+<br>
+<h3>Quantidade de luas</h3>
+<p>292 conhecidas</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Deus romano da agricultura e do tempo.</p>
+
+</div>
+
+
+    <div class="orbita urano-orbita">
+
+        <div class="urano planeta"></div>
+
+    </div>
+
+    <div id="urano-info" class="painel urano-painel">
+
+    <h2>Urano</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>50.724 km</p>
+<br>    
+<h3>Distância da Terra</h3>
+<p>~2,6 bilhões km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>84 anos terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: ~-197 °C</p>
+<p>Mínima: ~-224 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Hidrogênio, hélio e metano.</p>
+<br>
+<h3>Gravidade</h3>
+<p>8,69 m/s²</p>
+<br>
+<h3>Quantidade de luas</h3>
+<p>28 conhecidas</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Deus grego do céu.</p>
+
+</div>
+
+
+    <div class="orbita netuno-orbita">
+
+        <div class="netuno planeta"></div>
+
+    </div>
+
+    <div id="netuno-info" class="painel netuno-painel">
+
+    <h2>Netuno</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>49.244 km</p>
+<br>
+<h3>Distância da Terra</h3>
+<p>~4,3 bilhões km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>164,8 anos terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: ~-200 °C</p>
+<p>Mínima: ~-220 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Hidrogênio, hélio e metano.</p>
+<br>
+<h3>Gravidade</h3>
+<p>11,15 m/s²</p>
+<br>
+<h3>Quantidade de luas</h3>
+<p>16 conhecidas</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Deus romano dos mares.</p>
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+    <!-- Informação dos planetas -->
+
+    
+
+
+<div id="venus-info" class="painel venus-painel">
+
+
+    <h2>Vênus</h2>
+<br>
+<h3>Diâmetro</h3>
+<p>12.104 km</p>
+<br>
+<h3>Distância da Terra</h3>
+<p>~41 milhões km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>225 dias terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: ~475 °C</p>
+<p>Mínima: ~460 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Dióxido de carbono (~96%), nitrogênio e nuvens de ácido sulfúrico.</p>
+<br>
+<h3>Gravidade</h3>
+<p>8,87 m/s²</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Deusa romana do amor e da beleza.</p>
+
+</div>
+
+<div id="terra-info" class="painel terra-painel">
+
+
+    <h2>Terra</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>12.742 km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>365 dias</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima registrada: 56,7 °C</p>
+<p>Mínima registrada: -89,2 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Nitrogênio (~78%) e oxigênio (~21%).</p>
+<br>
+<h3>Gravidade</h3>
+<p>9,81 m/s²</p>
+<br>
+<h3>Quantidade de luas</h3>
+<p>1</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Palavra germânica relacionada ao “solo/chão”.</p>
+
+</div>
+
+<div id="lua-info" class="painel lua-painel">
+
+    <h2>Lua</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>3.474 km</p>
+<br>
+<h3>Distância da Terra</h3>
+<p>~384.400 km</p>
+<br>
+<h3>Translação ao redor da Terra</h3>
+<p>27,3 dias terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: 127 °C</p>
+<p>Mínima: -173 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Atmosfera extremamente fina (exosfera), composta por hélio, neônio e argônio.</p>
+<br>
+<h3>Gravidade</h3>
+<p>1,62 m/s²</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Do latim "Luna", nome da deusa romana da Lua.</p>
+
+</div>
+
+<div id="marte-info" class="painel marte-painel">
+
+    <h2>Marte</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>6.779 km</p>
+<br>
+<h3>Distância da Terra</h3>
+<p>~225 milhões km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>687 dias terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: 20 °C</p>
+<p>Mínima: -125 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Dióxido de carbono (~95%), nitrogênio e argônio.</p>
+<br>
+<h3>Gravidade</h3>
+<p>3,71 m/s²</p>
+<br>
+<h3>Quantidade de luas</h3>
+<p>2</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Deus romano da guerra.</p>
+
+</div>
+
+<div id="jupiter-info" class="painel jupiter-painel">
+
+    <h2>Júpiter</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>139.820 km</p>
+<br>
+<h3>Distância da Terra</h3>
+<p>~628 milhões km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>11,86 anos terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: ~-100 °C</p>
+<p>Mínima: ~-145 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Hidrogênio e hélio.</p>
+<br>
+<h3>Gravidade</h3>
+<p>24,79 m/s²</p>
+<br>
+<h3>Quantidade de luas</h3>
+<p>115 conhecidas</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Rei dos deuses na mitologia romana.</p>
+
+</div>
+
+<div id="saturno-info" class="painel saturno-painel">
+
+    <h2>Saturno</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>116.460 km</p>
+<br>
+<h3>Distância da Terra</h3>
+<p>~1,2 bilhão km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>29,4 anos terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: ~-130 °C</p>
+<p>Mínima: ~-190 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Hidrogênio e hélio.</p>
+<br>
+<h3>Gravidade</h3>
+<p>10,44 m/s²</p>
+<br>
+<h3>Quantidade de luas</h3>
+<p>292 conhecidas</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Deus romano da agricultura e do tempo.</p>
+
+</div>
+    
+<div id="urano-info" class="painel urano-painel">
+
+    <h2>Urano</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>50.724 km</p>
+<br>    
+<h3>Distância da Terra</h3>
+<p>~2,6 bilhões km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>84 anos terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: ~-197 °C</p>
+<p>Mínima: ~-224 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Hidrogênio, hélio e metano.</p>
+<br>
+<h3>Gravidade</h3>
+<p>8,69 m/s²</p>
+<br>
+<h3>Quantidade de luas</h3>
+<p>28 conhecidas</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Deus grego do céu.</p>
+
+</div>
+
+<div id="netuno-info" class="painel netuno-painel">
+
+    <h2>Netuno</h2>
+    <br>
+    <h3>Diâmetro</h3>
+<p>49.244 km</p>
+<br>
+<h3>Distância da Terra</h3>
+<p>~4,3 bilhões km</p>
+<br>
+<h3>Duração de um ano</h3>
+<p>164,8 anos terrestres</p>
+<br>
+<h3>Temperatura máxima e mínima</h3>
+<p>Máxima: ~-200 °C</p>
+<p>Mínima: ~-220 °C</p>
+<br>
+<h3>Composição atmosférica</h3>
+<p>Hidrogênio, hélio e metano.</p>
+<br>
+<h3>Gravidade</h3>
+<p>11,15 m/s²</p>
+<br>
+<h3>Quantidade de luas</h3>
+<p>16 conhecidas</p>
+<br>
+<h3>Origem do nome</h3>
+<p>Deus romano dos mares.</p>
+
+</div>
+
+
+
+<div class="meteoro m1"></div>
+<div class="meteoro m2"></div>
+<div class="meteoro m3"></div>
+<div class="meteoro m1"></div>
+<div class="meteoro m2"></div>
+<div class="meteoro m3"></div>  
+
+</body>
+</html>
+
